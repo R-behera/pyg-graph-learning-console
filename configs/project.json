@@ -1,73 +1,54 @@
 {
   "slug": "pyg-graph-learning-console",
-  "title": "PyG Graph Learning Console",
+  "title": "Merchant Network Risk Investigator",
   "project_type": "ml",
-  "domain": "Graph Machine Learning",
-  "summary": "Build a graph learning console for node, edge, and graph tasks with model selection, dataset diagnostics, and deployment-minded packaging.",
+  "domain": "Merchant Risk Intelligence",
+  "summary": "Score merchant, device, and account relationships to identify hidden exposure clusters and onboarding risk.",
   "tags": [
-    "pytorch-geometric",
+    "merchant-risk",
     "graph",
-    "gnn",
-    "ml"
+    "fintech",
+    "underwriting"
   ],
   "accent": "#2c31c8",
   "secondary_accent": "#2c3da9",
   "dashboard_metrics": [
     {
-      "label": "Model Lift",
-      "value": "78%",
-      "delta": "+6.4%"
+      "label": "Approval Precision",
+      "value": "82%",
+      "delta": "+5.1%"
     },
     {
-      "label": "Serving P95",
-      "value": "177ms",
-      "delta": "-12ms"
+      "label": "Loss Avoidance",
+      "value": "$420K",
+      "delta": "+$90K"
     },
     {
-      "label": "Data Freshness",
-      "value": "6h",
-      "delta": "steady"
+      "label": "Decision Cycle",
+      "value": "6.4h",
+      "delta": "-1.8h"
     }
   ],
   "sample_features": {
-    "engagement_score": 129,
-    "tenure_days": 351,
-    "payment_miss_count": 3,
-    "segment": "enterprise",
-    "priority_flag": true
+    "linked_entities": 14,
+    "owner_overlap": 3,
+    "payout_account_reuse": true,
+    "prior_chargeback_ties": 5,
+    "network_density": 0.42
   },
   "sample_metrics": {
-    "acquisition": 75.9,
-    "activation": 65.5,
-    "retention": 72.8,
-    "revenue": 130.3
+    "onboarding_precision": 0.82,
+    "manual_review_rate": 0.18,
+    "loss_avoidance_usd_k": 420,
+    "decision_cycle_hours": 6.4
   },
   "knowledge_base": [
-    "PyG Graph Learning Console is positioned as a Graph Machine Learning starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
-    "The primary value proposition is: Build a graph learning console for node, edge, and graph tasks with model selection, dataset diagnostics, and deployment-minded packaging.",
-    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
-    "Typical stakeholders include analytics, operations, product, and leadership teams working on pytorch-geometric, graph, gnn, ml.",
-    "Source paper: PyTorch Geometric",
-    "Official repo: https://github.com/pyg-team/pytorch_geometric",
-    "Production differentiation focus: Turn upstream graph machine learning capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+    "User: merchant risk teams approving or rejecting new merchants.",
+    "Primary pain: network-level fraud exposure is easy to miss during onboarding.",
+    "Decision output: approve, review, or reject with relationship-based rationale.",
+    "Business impact: lower merchant losses and faster safe approvals."
   ],
-  "research_key": "pyg-graph-learning-console",
-  "research_score": 9.725,
-  "paper_title": "PyTorch Geometric",
-  "paper_url": "https://arxiv.org/abs/1903.02428",
-  "repo_url": "https://github.com/pyg-team/pytorch_geometric",
-  "repo_org": "pyg-team",
-  "why_high_score": [
-    "Official or primary upstream repo with 23674 GitHub stars.",
-    "Active maintenance signal with recent push at 2026-04-08T15:55:18Z.",
-    "Graph Neural Network Library for PyTorch"
-  ],
-  "differentiation_hooks": [
-    "Turn upstream graph machine learning capabilities into a production-style application with operations-facing workflows.",
-    "Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.",
-    "Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
-  ],
-  "app_archetype": "workbench",
+  "app_archetype": "watchtower",
   "ui_profile": {
     "layout": "stack",
     "surface": "ink",
@@ -81,37 +62,37 @@
   },
   "app_modules": [
     {
-      "label": "Workbench 01",
-      "title": "Candidate Builder",
-      "description": "Evaluate a single candidate, item, or entity against the decision logic.",
+      "label": "Risk 01",
+      "title": "Onboarding Risk Score",
+      "description": "Score a merchant application using network-level exposure features.",
       "endpoint": "/score",
       "input_mode": "json",
-      "cta": "Evaluate Candidate",
-      "prefill": "{\n  \"features\": {\n    \"engagement_score\": 129,\n    \"tenure_days\": 351,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  }\n}",
-      "hint": "Candidate score and top factors will appear here.",
+      "cta": "Score Merchant",
+      "prefill": "{\n  \"features\": {\n    \"linked_entities\": 14,\n    \"owner_overlap\": 3,\n    \"payout_account_reuse\": true,\n    \"prior_chargeback_ties\": 5\n  }\n}",
+      "hint": "Merchant risk score appears here.",
       "span": "normal"
     },
     {
-      "label": "Workbench 02",
-      "title": "Tradeoff Explorer",
-      "description": "Compare multiple operating metrics against a baseline to understand the tradeoffs.",
+      "label": "Risk 02",
+      "title": "Exposure Delta Review",
+      "description": "Compare today's merchant network signal against the approval baseline.",
       "endpoint": "/analyze",
       "input_mode": "json",
-      "cta": "Explore Tradeoffs",
-      "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 75.9,\n    \"activation\": 65.5,\n    \"retention\": 72.8,\n    \"revenue\": 130.3\n  },\n  \"baseline\": {\n    \"acquisition\": 69.83,\n    \"activation\": 60.26,\n    \"retention\": 66.98,\n    \"revenue\": 119.88\n  }\n}",
-      "hint": "Tradeoff summary will appear here.",
-      "span": "normal"
+      "cta": "Review Exposure",
+      "prefill": "{\n  \"metrics\": {\n    \"onboarding_precision\": 82.0,\n    \"manual_review_rate\": 18.0,\n    \"decision_cycle_hours\": 6.4\n  },\n  \"baseline\": {\n    \"onboarding_precision\": 76.9,\n    \"manual_review_rate\": 21.2,\n    \"decision_cycle_hours\": 8.2\n  }\n}",
+      "hint": "Exposure review appears here.",
+      "span": "wide"
     },
     {
-      "label": "Workbench 03",
-      "title": "Next-Step Planner",
-      "description": "Turn the current signals into an implementation-ready next-step recommendation.",
+      "label": "Risk 03",
+      "title": "Underwriter Note",
+      "description": "Draft the note the underwriter will use for the final onboarding decision.",
       "endpoint": "/recommend",
       "input_mode": "json",
-      "cta": "Plan Next Step",
-      "prefill": "{\n  \"prompt\": \"Recommend the next best action for PyG Graph Learning Console.\",\n  \"features\": {\n    \"engagement_score\": 129,\n    \"tenure_days\": 351,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 75.9,\n    \"activation\": 65.5,\n    \"retention\": 72.8,\n    \"revenue\": 130.3\n  }\n}",
-      "hint": "Recommended actions and rationale will appear here.",
-      "span": "wide"
+      "cta": "Draft Note",
+      "prefill": "{\n  \"prompt\": \"Write the final underwriting recommendation for this merchant network profile.\",\n  \"features\": {\n    \"linked_entities\": 14,\n    \"network_density\": 0.42\n  },\n  \"metrics\": {\n    \"onboarding_precision\": 0.82,\n    \"loss_avoidance_usd_k\": 420\n  }\n}",
+      "hint": "Underwriter note appears here.",
+      "span": "normal"
     }
   ]
 }

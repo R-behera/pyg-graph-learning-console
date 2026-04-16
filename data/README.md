@@ -1,4 +1,13 @@
+# Data notes
 
-# Data Notes
+This project is framed around `Merchant Risk Intelligence`.
 
-This folder holds generated examples for PyG Graph Learning Console. Run `python scripts/bootstrap_data.py` to create mock request and response payloads under `data/mock/`.
+## Intended inputs
+
+- Business or case context from the target user
+- Historical metrics or baseline comparisons
+- Retrieval or workflow context where relevant
+
+## Use-case reminder
+
+High-risk merchants can look clean in isolation but reveal hidden exposure through devices, owners, and payout networks.

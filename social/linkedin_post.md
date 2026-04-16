@@ -1,19 +1,16 @@
-Today I shipped **PyG Graph Learning Console**, a research-backed Graph Machine Learning project inspired by **PyTorch Geometric**.
+Shipped **Merchant Network Risk Investigator** today.
 
-        What I changed from the base research or repo:
-        1. Turn upstream graph machine learning capabilities into a production-style application with operations-facing workflows.
-2. Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.
-3. Connect model behavior to concrete business decisions so the project is easier to evaluate and present.
+This one is built around a real workflow for **Merchant risk and onboarding teams**.
 
-I also reviewed the upstream repo and focused on gaps like: No container packaging signal detected, which makes demos and deployment less portable.
+Problem:
+High-risk merchants can look clean in isolation but reveal hidden exposure through devices, owners, and payout networks.
 
-        Why it matters:
-        - easier to demo
-        - easier to operate
-        - easier to explain to product, analytics, and engineering teams
+What it helps decide:
+Approve, review, or reject merchant onboarding based on network-level risk.
 
-        Repo: https://github.com/R-behera/pyg-graph-learning-console
-        Paper: https://arxiv.org/abs/1903.02428
-        Screenshot: demo/screenshot.png
+Why that matters:
+Reduce avoidable merchant losses and speed safe approvals.
 
-        #pytorchgeometric #graph #gnn #ml #AI #MachineLearning #LLM #DataScience
+Repo: https://github.com/R-behera/pyg-graph-learning-console
+
+#merchantrisk #graph #fintech #underwriting #AI #MachineLearning #DataScience
