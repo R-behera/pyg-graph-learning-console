@@ -1,0 +1,15 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyg-graph-learning-console"
+version = "0.1.0"
+description = "Build a graph learning console for node, edge, and graph tasks with model selection, dataset diagnostics, and deployment-minded packaging."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

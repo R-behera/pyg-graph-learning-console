@@ -1,0 +1,114 @@
+
+        <!doctype html>
+        <html lang="en">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>PyG Graph Learning Console</title>
+          <link rel="stylesheet" href="./styles.css">
+        </head>
+        <body class="surface-ink">
+          <div class="page layout-stack eyebrow-solid headline-normal modules-3 hero-align-center">
+            <section class="hero">
+              <div class="panel hero-copy">
+                <span class="eyebrow" data-health>Decision Workbench</span>
+                <h1 id="project-title">PyG Graph Learning Console</h1>
+                <p id="project-summary" class="lead">Build a graph learning console for node, edge, and graph tasks with model selection, dataset diagnostics, and deployment-minded packaging.</p>
+                <ul id="project-tags" class="tag-list">
+                  <li>pytorch-geometric</li><li>graph</li><li>gnn</li><li>ml</li>
+                </ul>
+              </div>
+              <div class="panel hero-side">
+                <div class="metric-grid">
+                  <article class='card'><span>Model Lift</span><strong>78%</strong><em>+6.4%</em></article>
+<article class='card'><span>Serving P95</span><strong>177ms</strong><em>-12ms</em></article>
+<article class='card'><span>Data Freshness</span><strong>6h</strong><em>steady</em></article>
+                </div>
+                <div class="mini-grid">
+                  <article class='mini-card'><span>Project Type</span><strong>ML</strong></article><article class='mini-card'><span>Domain</span><strong>Graph Machine Learning</strong></article><article class='mini-card'><span>Application</span><strong>Decision Workbench</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
+                </div>
+              </div>
+            </section>
+            <section class="app-grid">
+              <article class="panel module js-module span-normal">
+          <div class="module-header">
+            <span>Workbench 01</span>
+            <h2>Candidate Builder</h2>
+            <p>Evaluate a single candidate, item, or entity against the decision logic.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;features&quot;: {
+    &quot;engagement_score&quot;: 129,
+    &quot;tenure_days&quot;: 351,
+    &quot;payment_miss_count&quot;: 3,
+    &quot;segment&quot;: &quot;enterprise&quot;,
+    &quot;priority_flag&quot;: true
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/score" data-input-mode="json">Evaluate Candidate</button>
+          </div>
+          <pre class="js-output">Candidate score and top factors will appear here.</pre>
+        </article>
+<article class="panel module js-module span-normal">
+          <div class="module-header">
+            <span>Workbench 02</span>
+            <h2>Tradeoff Explorer</h2>
+            <p>Compare multiple operating metrics against a baseline to understand the tradeoffs.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;metrics&quot;: {
+    &quot;acquisition&quot;: 75.9,
+    &quot;activation&quot;: 65.5,
+    &quot;retention&quot;: 72.8,
+    &quot;revenue&quot;: 130.3
+  },
+  &quot;baseline&quot;: {
+    &quot;acquisition&quot;: 69.83,
+    &quot;activation&quot;: 60.26,
+    &quot;retention&quot;: 66.98,
+    &quot;revenue&quot;: 119.88
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Explore Tradeoffs</button>
+          </div>
+          <pre class="js-output">Tradeoff summary will appear here.</pre>
+        </article>
+<article class="panel module js-module span-wide">
+          <div class="module-header">
+            <span>Workbench 03</span>
+            <h2>Next-Step Planner</h2>
+            <p>Turn the current signals into an implementation-ready next-step recommendation.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;prompt&quot;: &quot;Recommend the next best action for PyG Graph Learning Console.&quot;,
+  &quot;features&quot;: {
+    &quot;engagement_score&quot;: 129,
+    &quot;tenure_days&quot;: 351,
+    &quot;payment_miss_count&quot;: 3,
+    &quot;segment&quot;: &quot;enterprise&quot;,
+    &quot;priority_flag&quot;: true
+  },
+  &quot;metrics&quot;: {
+    &quot;acquisition&quot;: 75.9,
+    &quot;activation&quot;: 65.5,
+    &quot;retention&quot;: 72.8,
+    &quot;revenue&quot;: 130.3
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Plan Next Step</button>
+          </div>
+          <pre class="js-output">Recommended actions and rationale will appear here.</pre>
+        </article>
+            </section>
+            <footer class="footer">
+              <span>Graph Machine Learning • ML • Decision Workbench</span>
+              <span>pyg-graph-learning-console</span>
+            </footer>
+          </div>
+          <script id="bootstrap-data" type="application/json">{"project": {"slug": "pyg-graph-learning-console", "title": "PyG Graph Learning Console", "project_type": "ml", "domain": "Graph Machine Learning", "summary": "Build a graph learning console for node, edge, and graph tasks with model selection, dataset diagnostics, and deployment-minded packaging.", "tags": ["pytorch-geometric", "graph", "gnn", "ml"]}, "app_archetype": "workbench", "ui_profile": {"layout": "stack", "surface": "ink", "font_stack": "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif", "radius": 28, "shadow": 48, "eyebrow_style": "solid", "module_columns": 3, "hero_align": "center", "headline_mode": "normal"}, "app_modules": [{"label": "Workbench 01", "title": "Candidate Builder", "description": "Evaluate a single candidate, item, or entity against the decision logic.", "endpoint": "/score", "input_mode": "json", "cta": "Evaluate Candidate", "prefill": "{\n  \"features\": {\n    \"engagement_score\": 129,\n    \"tenure_days\": 351,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  }\n}", "hint": "Candidate score and top factors will appear here.", "span": "normal"}, {"label": "Workbench 02", "title": "Tradeoff Explorer", "description": "Compare multiple operating metrics against a baseline to understand the tradeoffs.", "endpoint": "/analyze", "input_mode": "json", "cta": "Explore Tradeoffs", "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 75.9,\n    \"activation\": 65.5,\n    \"retention\": 72.8,\n    \"revenue\": 130.3\n  },\n  \"baseline\": {\n    \"acquisition\": 69.83,\n    \"activation\": 60.26,\n    \"retention\": 66.98,\n    \"revenue\": 119.88\n  }\n}", "hint": "Tradeoff summary will appear here.", "span": "normal"}, {"label": "Workbench 03", "title": "Next-Step Planner", "description": "Turn the current signals into an implementation-ready next-step recommendation.", "endpoint": "/recommend", "input_mode": "json", "cta": "Plan Next Step", "prefill": "{\n  \"prompt\": \"Recommend the next best action for PyG Graph Learning Console.\",\n  \"features\": {\n    \"engagement_score\": 129,\n    \"tenure_days\": 351,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 75.9,\n    \"activation\": 65.5,\n    \"retention\": 72.8,\n    \"revenue\": 130.3\n  }\n}", "hint": "Recommended actions and rationale will appear here.", "span": "wide"}], "sample_features": {"engagement_score": 129, "tenure_days": 351, "payment_miss_count": 3, "segment": "enterprise", "priority_flag": true}, "sample_metrics": {"acquisition": 75.9, "activation": 65.5, "retention": 72.8, "revenue": 130.3}, "knowledge_base": ["PyG Graph Learning Console is positioned as a Graph Machine Learning starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.", "The primary value proposition is: Build a graph learning console for node, edge, and graph tasks with model selection, dataset diagnostics, and deployment-minded packaging.", "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.", "Typical stakeholders include analytics, operations, product, and leadership teams working on pytorch-geometric, graph, gnn, ml.", "Source paper: PyTorch Geometric", "Official repo: https://github.com/pyg-team/pytorch_geometric", "Production differentiation focus: Turn upstream graph machine learning capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."], "dashboard_metrics": [{"label": "Model Lift", "value": "78%", "delta": "+6.4%"}, {"label": "Serving P95", "value": "177ms", "delta": "-12ms"}, {"label": "Data Freshness", "value": "6h", "delta": "steady"}]}</script>
+          <script src="./app.js"></script>
+        </body>
+        </html>
