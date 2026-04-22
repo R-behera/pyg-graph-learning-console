@@ -7,7 +7,7 @@
 
 ## Why this exists
 
-Score merchant, device, and account relationships to identify hidden exposure clusters and onboarding risk.
+Score merchants, devices, and account relationships to identify hidden exposure clusters and onboarding risk.
 
 ## Handoff checklist
 
